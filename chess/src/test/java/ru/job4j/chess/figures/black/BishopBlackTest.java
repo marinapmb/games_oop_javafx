@@ -97,7 +97,8 @@ class BishopBlackTest {
         );
 
         assertThat(exception.getMessage())
-                .isEqualTo(String.format("Could not way by diagonal from %s to %s", startCell, destCell));
+                .isEqualTo(String.format("Could not way by diagonal from %s to %s",
+                        startCell, destCell));
     }
 
     @Test
@@ -112,7 +113,8 @@ class BishopBlackTest {
         );
 
         assertThat(exception.getMessage())
-                .isEqualTo(String.format("Could not way by diagonal from %s to %s", startCell, destCell));
+                .isEqualTo(String.format("Could not way by diagonal from %s to %s",
+                        startCell, destCell));
     }
 
     @Test
